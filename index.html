@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product list</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">DeviceHub</a>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+
+            <li class="category-dropdown-container">
+                <span class="category-current">Category</span>
+                <button class="category-arrow-btn">&#9660;</button>
+                <ul id="category-dropdown-menu" class="category-dropdown-menu"></ul>
+            </li>
+
+        </ul>
+
+        <input type="search" class="search" aria-label="Cari produk">
+
+        <div class="nav-icons">
+            <a href="#" class="circle"></a>
+            <a href="#" class="circle"></a>
+            <a href="#" class="circle"></a>
+        </div>
+    </nav>
+
+    <section class="hero"></section>
+
+     <div class="section-head">
+        <h2>Product List</h2>
+        <span id="count"></span>
+    </div>
+
+    <p id="status">Loading Data...</p>
+    <div id="product-list"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
